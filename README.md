@@ -27,12 +27,8 @@
 - **[AIStyle](https://theaistyle.com)** (Side Project)
   - Lead engineering on a 3-person team that built a live AI styling app from scratch (6 languages, 8 partner brands), with a Gemini-powered analysis pipeline and a PostgreSQL rule engine the PM tunes without deploys (TypeScript/React).
   - Built an AI agent workflow from request to merged PR: subagent committees settle design questions by risk tier, escalating unresolved high-risk ones and every release to a human; every change passes ~2,300 Vitest tests and Playwright E2E.
-- **[AI Interview Platform](https://github.com/zidane0000/ai_interview_platform)**
-  - Full-stack AI-powered interview platform with BYOK (Bring Your Own Key) support. Monorepo combining Go backend and React/TypeScript frontend. Supports OpenAI, Gemini, Groq, and any OpenAI-compatible API.
-- **[AI Mock Interview Platform – Frontend](https://github.com/zidane0000/AI_Interview_Frontend)**
-  - A React/TypeScript frontend for AI-powered mock interviews, designed for seamless user interaction.
-- **[AI Mock Interview Platform – Backend](https://github.com/zidane0000/AI_Interview_Backend)**
-  - A Go backend supporting multiple LLM providers and RESTful APIs, enabling scalable and modular interview simulations.
+- **[AI Interview Platform](https://github.com/zidane0000/ai_interview_platform)** (Open Source)
+  - AI mock-interview platform with BYOK (Bring Your Own Key): supports OpenAI, Gemini, and any OpenAI-compatible API. Go backend and React/TypeScript frontend ship as a single binary; consolidated from the former separate frontend and backend repositories.
 
 ---
 
